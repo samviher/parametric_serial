@@ -1,0 +1,26 @@
+Job ID: 1628769
+Node: gl3015
+Allocated CPUs: 1
+Python 3.13.2
+Running pytest tests
+============================= test session starts ==============================
+platform linux -- Python 3.13.2, pytest-8.3.5, pluggy-1.7.0 -- /home/samviher/mamba_envs/parametric_serial/bin/python
+cachedir: .pytest_cache
+rootdir: /home/samviher/parametric_serial
+collecting ... collected 7 items
+
+tests/test_simulation.py::test_array_dimensions PASSED                   [ 14%]
+tests/test_simulation.py::test_parameter_values PASSED                   [ 28%]
+tests/test_simulation.py::test_initial_curve PASSED                      [ 42%]
+tests/test_simulation.py::test_coordinate_bounds PASSED                  [ 57%]
+tests/test_simulation.py::test_straight_line_length PASSED               [ 71%]
+tests/test_simulation.py::test_zero_arc_length PASSED                    [ 85%]
+tests/test_simulation.py::test_circle_arc_length PASSED                  [100%]
+
+============================== 7 passed in 0.17s ===============================
+Starting serial simulation
+Number of workers: 1
+Number of frames: 2000
+Points per frame: 5000
+Total runtime: 0.556034 seconds
+Simulation completed successfully

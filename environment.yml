@@ -1,0 +1,9 @@
+name: parametric_serial
+
+channels:
+  - conda-forge
+
+dependencies:
+  - python=3.13.2
+  - numpy=2.2.6
+  - pytest=8.3.5

@@ -1,0 +1,20 @@
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Pytest cache
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+mamba_envs/
+
+# Temporary files
+*.tmp
+*.swp
+
+# macOS system files
+.DS_Store

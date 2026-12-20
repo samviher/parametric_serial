@@ -1,0 +1,15 @@
+JobID           JobName      State ExitCode    Elapsed  AllocCPUS     ReqMem     MaxRSS 
+------------ ---------- ---------- -------- ---------- ---------- ---------- ---------- 
+1628769      parametri+  COMPLETED      0:0   00:00:02          1       256M            
+1628769.bat+      batch  COMPLETED      0:0   00:00:02          1                26948K 
+1628769.ext+     extern  COMPLETED      0:0   00:00:02          1                       
+Job ID: 1628769
+Cluster: greatlakes
+User/Group: samviher/samviher
+State: COMPLETED (exit code 0)
+Cores: 1
+CPU Utilized: 00:00:01
+CPU Efficiency: 50.00% of 00:00:02 core-walltime
+Job Wall-clock time: 00:00:02
+Memory Utilized: 26.32 MB
+Memory Efficiency: 10.28% of 256.00 MB (256.00 MB/node)
